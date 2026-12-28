@@ -7,13 +7,17 @@ Software Engineer Intern @ **Cloudflare** & Computer Science @ **The University 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/khoinguyen_pham)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@khoinguyen_pham)
 
-### About me
+### Working on
+
+**—** &nbsp;[**EmDash**](https://github.com/emdash-cms/emdash): the spiritual successor to WordPress
+
+### Side quests
+
+🎹 &nbsp;[**Stave**](https://stave.noahpham.me): learn real songs on your own piano, one note at a time
+
+🪸 &nbsp;[**Corral**](https://corral.noahpham.me): a Mac menu bar app for people running lots of coding agents
 
 🏆 &nbsp;**13 hackathon wins** &nbsp;🥇🥇🥇🥇🥇🥇🥇🥇 &nbsp;🥈🥈🥈🥈 &nbsp;🥉
-
-📫 &nbsp;Reach me at **ptknguyen04@gmail.com**
-
-⚡ &nbsp;**Fun fact:** I love playing sports and being active. I play 🏀 ⚽️ 🎱 🏓 ⛳️ 🎳 ♟️ and a lot more!
 
 <br>
 
